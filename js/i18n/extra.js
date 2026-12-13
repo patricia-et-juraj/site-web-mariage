@@ -99,7 +99,7 @@ export const cs = {
     ],
   },
   footer: { text: "S láskou, {person1} & {person2}" },
-  countdown: { days: "dní", hours: "hodin", min: "min", sec: "sek", today: "Je to dnes!", hint: "Psst… možná se tu skrývá tajemství 100 dní před svatbou" },
+  countdown: { days: "dní", hours: "hodin", min: "min", sec: "sek", today: "Je to dnes!" },
   gallery: { videoBadge: "Video bude doplněno", placeholderLine1: "Přidejte video do", placeholderLine2: "Poté nastavte", placeholderLine2b: "v config.js", close: "Zavřít", lightboxAria: "Zvětšené médium", playVideo: "Přehrát video", enlarge: "Zvětšit" },
   easterEggs: {
     konami: "Našli jste tajný kód! Počítáme s vámi, že roztáčíte parket.",
@@ -107,7 +107,6 @@ export const cs = {
     logoClicks: "Psst… Juraj dlouho vybíral prsten. Patricie řekla ano dřív, než domluvil.",
     secretWord: "20 · 03 · 27 — poznačte si datum, těšíme se na vás!",
     footerHearts: "Děkujeme, že jste v našich životech",
-    countdown100: "Už jen 100 dní… stres roste, ale i vzrušení!",
   },
 };
 
@@ -211,7 +210,7 @@ export const en = {
     ],
   },
   footer: { text: "With love, {person1} & {person2}" },
-  countdown: { days: "days", hours: "hours", min: "min", sec: "sec", today: "It's today!", hint: "Psst… a secret may hide here 100 days before the wedding" },
+  countdown: { days: "days", hours: "hours", min: "min", sec: "sec", today: "It's today!" },
   gallery: { videoBadge: "Video coming soon", placeholderLine1: "Add your video to", placeholderLine2: "Then set", placeholderLine2b: "in config.js", close: "Close", lightboxAria: "Enlarged media", playVideo: "Play video", enlarge: "Enlarge" },
   easterEggs: {
     konami: "You found the secret code! We're counting on you to get everyone dancing.",
@@ -219,7 +218,6 @@ export const en = {
     logoClicks: "Psst… Juraj took his time choosing the ring. Patricia said yes before he finished his sentence.",
     secretWord: "20 · 03 · 27 — save the date, we can't wait to see you!",
     footerHearts: "Thank you for being in our lives",
-    countdown100: "Only 100 days left… the stress is rising, and so is the excitement!",
   },
 };
 
@@ -323,7 +321,7 @@ export const es = {
     ],
   },
   footer: { text: "Con cariño, {person1} y {person2}" },
-  countdown: { days: "días", hours: "horas", min: "min", sec: "seg", today: "¡Es hoy!", hint: "Psst… puede que haya un secreto aquí 100 días antes de la boda" },
+  countdown: { days: "días", hours: "horas", min: "min", sec: "seg", today: "¡Es hoy!" },
   gallery: { videoBadge: "Video pronto", placeholderLine1: "Agrega tu video en", placeholderLine2: "Luego pon", placeholderLine2b: "en config.js", close: "Cerrar", lightboxAria: "Medio ampliado", playVideo: "Reproducir video", enlarge: "Ampliar" },
   easterEggs: {
     konami: "¡Encontraste el código secreto! Contamos contigo para llenar la pista de baile.",
@@ -331,6 +329,5 @@ export const es = {
     logoClicks: "Psst… Juraj se demoró en elegir el anillo. Patricia dijo que sí antes de que terminara la frase.",
     secretWord: "20 · 03 · 27 — anoten la fecha, ¡tenemos muchas ganas de verlos!",
     footerHearts: "Gracias por estar en nuestras vidas",
-    countdown100: "¡Solo quedan 100 días… sube el estrés, y también la emoción!",
   },
 };

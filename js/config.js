@@ -81,6 +81,5 @@ export const siteConfig = {
     logoClicks: { enabled: true, requiredClicks: 5 },
     secretWord: { enabled: true, word: "200327" },
     footerHearts: { enabled: true },
-    countdown100: { enabled: true },
   },
 };

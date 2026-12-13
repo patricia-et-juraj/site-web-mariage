@@ -202,7 +202,6 @@ export const translations = {
       min: "min",
       sec: "sec",
       today: "C'est aujourd'hui !",
-      hint: "Psst… un secret se cache peut-être ici le jour J − 100",
     },
     gallery: {
       videoBadge: "Vidéo à ajouter",
@@ -222,7 +221,6 @@ export const translations = {
         "Psst… Juraj a mis du temps à choisir la bague. Patricia a dit oui avant qu'il finisse sa phrase.",
       secretWord: "20 · 03 · 27 — marquez la date, on a hâte de vous voir !",
       footerHearts: "Merci d'être dans notre vie",
-      countdown100: "Plus que 100 jours… le stress monte, l'excitation aussi !",
     },
   },
 
@@ -427,7 +425,6 @@ export const translations = {
       min: "min",
       sec: "sek",
       today: "Je to dnes!",
-      hint: "Psst… možno sa tu skrýva tajomstvo 100 dní pred svadbou",
     },
     gallery: {
       videoBadge: "Video bude doplnené",
@@ -447,7 +444,6 @@ export const translations = {
         "Psst… Juraj dlho vyberal prsteň. Patrícia povedala áno skôr, než dohovoril.",
       secretWord: "20 · 03 · 27 — poznačte si dátum, tešíme sa na vás!",
       footerHearts: "Ďakujeme, že ste v našich životoch",
-      countdown100: "Už len 100 dní… stres rastie, ale aj vzrušenie!",
     },
   },
 

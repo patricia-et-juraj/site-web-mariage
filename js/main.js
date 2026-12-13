@@ -372,7 +372,6 @@ function renderPage() {
 function buildEasterEggConfig() {
   const tr = t().easterEggs;
   return {
-    wedding: { date: wedding.date },
     easterEggs: {
       konami: { enabled: easterEggs.konami.enabled, message: tr.konami },
       ampersand: { enabled: easterEggs.ampersand.enabled, message: tr.ampersand },
@@ -387,7 +386,6 @@ function buildEasterEggConfig() {
         message: tr.secretWord,
       },
       footerHearts: { enabled: easterEggs.footerHearts.enabled, message: tr.footerHearts },
-      countdown100: { enabled: easterEggs.countdown100.enabled, message: tr.countdown100 },
     },
   };
 }
@@ -402,7 +400,6 @@ function updateCountdown() {
 
   if (diff <= 0) {
     el.innerHTML = `<span class="countdown-label">${tr.today}</span>`;
-    el.removeAttribute("title");
     return;
   }
 
@@ -416,12 +413,6 @@ function updateCountdown() {
     <div class="countdown-item"><span class="countdown-value">${hours}</span><span class="countdown-unit">${tr.hours}</span></div>
     <div class="countdown-item"><span class="countdown-value">${minutes}</span><span class="countdown-unit">${tr.min}</span></div>
     <div class="countdown-item"><span class="countdown-value">${seconds}</span><span class="countdown-unit">${tr.sec}</span></div>`;
-
-  if (days >= 100) {
-    el.title = tr.hint;
-  } else {
-    el.removeAttribute("title");
-  }
 }
 
 function initCountdown() {

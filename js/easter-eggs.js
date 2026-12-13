@@ -8,10 +8,6 @@ function getEggs() {
   return eggConfig?.easterEggs ?? {};
 }
 
-function getWeddingDate() {
-  return eggConfig?.wedding?.date;
-}
-
 const KONAMI = [
   "ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown",
   "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight",
@@ -28,7 +24,6 @@ export function initEasterEggs(config) {
   initLogoClicks();
   initSecretWord();
   initFooterHearts();
-  initCountdown100();
 }
 
 function initToast() {
@@ -153,27 +148,6 @@ function initFooterHearts() {
       clicks = 0;
       showToast(egg.message);
       launchHearts();
-    }
-  });
-}
-
-function initCountdown100() {
-  const el = document.getElementById("countdown");
-  if (!el) return;
-
-  let triggered = false;
-
-  el.addEventListener("click", () => {
-    const egg = getEggs().countdown100;
-    if (!egg?.enabled || triggered) return;
-
-    const weddingDate = getWeddingDate();
-    if (!weddingDate) return;
-
-    const days = Math.floor((new Date(weddingDate).getTime() - Date.now()) / (1000 * 60 * 60 * 24));
-    if (days === 100) {
-      triggered = true;
-      showToast(egg.message, { confetti: true });
     }
   });
 }
