@@ -402,6 +402,7 @@ function updateCountdown() {
 
   if (diff <= 0) {
     el.innerHTML = `<span class="countdown-label">${tr.today}</span>`;
+    el.removeAttribute("title");
     return;
   }
 
@@ -415,7 +416,12 @@ function updateCountdown() {
     <div class="countdown-item"><span class="countdown-value">${hours}</span><span class="countdown-unit">${tr.hours}</span></div>
     <div class="countdown-item"><span class="countdown-value">${minutes}</span><span class="countdown-unit">${tr.min}</span></div>
     <div class="countdown-item"><span class="countdown-value">${seconds}</span><span class="countdown-unit">${tr.sec}</span></div>`;
-  el.title = tr.hint;
+
+  if (days >= 100) {
+    el.title = tr.hint;
+  } else {
+    el.removeAttribute("title");
+  }
 }
 
 function initCountdown() {
