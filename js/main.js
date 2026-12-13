@@ -372,6 +372,7 @@ function renderPage() {
 function buildEasterEggConfig() {
   const tr = t().easterEggs;
   return {
+    wedding: { date: wedding.date },
     easterEggs: {
       konami: { enabled: easterEggs.konami.enabled, message: tr.konami },
       ampersand: { enabled: easterEggs.ampersand.enabled, message: tr.ampersand },
@@ -386,6 +387,7 @@ function buildEasterEggConfig() {
         message: tr.secretWord,
       },
       footerHearts: { enabled: easterEggs.footerHearts.enabled, message: tr.footerHearts },
+      countdownDays: { enabled: easterEggs.countdownDays.enabled, message: tr.countdownDays },
     },
   };
 }
@@ -409,7 +411,7 @@ function updateCountdown() {
   const seconds = Math.floor((diff / 1000) % 60);
 
   el.innerHTML = `
-    <div class="countdown-item"><span class="countdown-value">${days}</span><span class="countdown-unit">${tr.days}</span></div>
+    <div class="countdown-item" data-countdown-days><span class="countdown-value">${days}</span><span class="countdown-unit">${tr.days}</span></div>
     <div class="countdown-item"><span class="countdown-value">${hours}</span><span class="countdown-unit">${tr.hours}</span></div>
     <div class="countdown-item"><span class="countdown-value">${minutes}</span><span class="countdown-unit">${tr.min}</span></div>
     <div class="countdown-item"><span class="countdown-value">${seconds}</span><span class="countdown-unit">${tr.sec}</span></div>`;

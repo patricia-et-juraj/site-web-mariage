@@ -326,6 +326,11 @@ h3 {
   min-width: 4.5rem;
 }
 
+.countdown-item[data-countdown-days] {
+  cursor: pointer;
+  user-select: none;
+}
+
 .countdown-value {
   font-family: var(--font-heading);
   font-size: clamp(2rem, 5vw, 3rem);

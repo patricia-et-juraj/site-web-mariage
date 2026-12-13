@@ -221,6 +221,7 @@ export const translations = {
         "Psst… Juraj a mis du temps à choisir la bague. Patricia a dit oui avant qu'il finisse sa phrase.",
       secretWord: "20 · 03 · 27 — marquez la date, on a hâte de vous voir !",
       footerHearts: "Merci d'être dans notre vie",
+      countdownDays: "C'est dans {days} jours !",
     },
   },
 
@@ -444,6 +445,7 @@ export const translations = {
         "Psst… Juraj dlho vyberal prsteň. Patrícia povedala áno skôr, než dohovoril.",
       secretWord: "20 · 03 · 27 — poznačte si dátum, tešíme sa na vás!",
       footerHearts: "Ďakujeme, že ste v našich životoch",
+      countdownDays: "Je to o {days} dní!",
     },
   },
 

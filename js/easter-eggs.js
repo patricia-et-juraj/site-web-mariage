@@ -8,6 +8,10 @@ function getEggs() {
   return eggConfig?.easterEggs ?? {};
 }
 
+function getWeddingDate() {
+  return eggConfig?.wedding?.date;
+}
+
 const KONAMI = [
   "ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown",
   "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight",
@@ -24,6 +28,7 @@ export function initEasterEggs(config) {
   initLogoClicks();
   initSecretWord();
   initFooterHearts();
+  initCountdownDays();
 }
 
 function initToast() {
@@ -149,6 +154,27 @@ function initFooterHearts() {
       showToast(egg.message);
       launchHearts();
     }
+  });
+}
+
+function initCountdownDays() {
+  const el = document.getElementById("countdown");
+  if (!el) return;
+
+  el.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-countdown-days]")) return;
+
+    const egg = getEggs().countdownDays;
+    if (!egg?.enabled) return;
+
+    const weddingDate = getWeddingDate();
+    if (!weddingDate) return;
+
+    const days = Math.floor((new Date(weddingDate).getTime() - Date.now()) / (1000 * 60 * 60 * 24));
+    if (days <= 0) return;
+
+    const message = (egg.message ?? "C'est dans {days} jours !").replaceAll("{days}", String(days));
+    showToast(message, { confetti: true });
   });
 }
 

@@ -107,6 +107,7 @@ export const cs = {
     logoClicks: "Psst… Juraj dlouho vybíral prsten. Patricie řekla ano dřív, než domluvil.",
     secretWord: "20 · 03 · 27 — poznačte si datum, těšíme se na vás!",
     footerHearts: "Děkujeme, že jste v našich životech",
+    countdownDays: "Je to za {days} dní!",
   },
 };
 
@@ -218,6 +219,7 @@ export const en = {
     logoClicks: "Psst… Juraj took his time choosing the ring. Patricia said yes before he finished his sentence.",
     secretWord: "20 · 03 · 27 — save the date, we can't wait to see you!",
     footerHearts: "Thank you for being in our lives",
+    countdownDays: "It's in {days} days!",
   },
 };
 
@@ -329,5 +331,6 @@ export const es = {
     logoClicks: "Psst… Juraj se demoró en elegir el anillo. Patricia dijo que sí antes de que terminara la frase.",
     secretWord: "20 · 03 · 27 — anoten la fecha, ¡tenemos muchas ganas de verlos!",
     footerHearts: "Gracias por estar en nuestras vidas",
+    countdownDays: "¡Faltan {days} días!",
   },
 };
